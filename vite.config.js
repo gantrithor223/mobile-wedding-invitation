@@ -2,6 +2,6 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
-  base: '/모청/',
+  base: '/mobile-wedding-invitation/',
   plugins: [react()],
 })
